@@ -142,6 +142,9 @@ The easiest and fastest way is via our live chat on our [website](https://blockb
 #### 1.0.5
 * Bugfixes and security improvements.
 
+#### 1.0.6
+* Bugfixes.
+
 ### Upgrade Notice
 
 - No breaking changes

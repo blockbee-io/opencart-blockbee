@@ -138,7 +138,7 @@ class BlockBeeHelper
     {
         $info = BlockBeeHelper::get_info(null, true, null);
 
-        if (empty($info)) {
+        if (empty($info) || !is_array($info)) {
             return null;
         }
 
@@ -147,6 +147,12 @@ class BlockBeeHelper
         $coins = [];
 
         foreach ($info as $chain => $data) {
+            // When the API fails, the reply holds strings such as
+            // "status": "error" instead of coin lists. Skip them.
+            if (!is_array($data)) {
+                continue;
+            }
+
             $is_base_coin = in_array('ticker', array_keys($data));
             if ($is_base_coin) {
                 $coins[$chain] = [
@@ -158,6 +164,10 @@ class BlockBeeHelper
 
             $base_ticker = "{$chain}_";
             foreach ($data as $token => $subdata) {
+                if (!is_array($subdata)) {
+                    continue;
+                }
+
                 $chain_upper = strtoupper($chain);
                 $coins[$base_ticker . $token] = [
                     'name' => "{$subdata['coin']} ({$chain_upper})",
@@ -166,7 +176,7 @@ class BlockBeeHelper
             }
         }
 
-        return $coins;
+        return $coins ?: null;
     }
 
 

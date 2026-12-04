@@ -15,9 +15,13 @@ class ControllerExtensionPaymentBlockBee extends Controller
 
         $this->load->model('setting/setting');
 
-        if (($this->request->server['REQUEST_METHOD'] == 'POST')) {
+        // The coin fields come from the API's coin list. If it failed to load,
+        // the form had no coin fields, and saving would wipe the saved coins.
+        $posted_coins = json_decode(html_entity_decode(isset($this->request->post['payment_blockbee_cryptocurrencies_array_cache']) ? (string)$this->request->post['payment_blockbee_cryptocurrencies_array_cache'] : '', ENT_QUOTES, 'UTF-8'), true);
 
-
+        if (($this->request->server['REQUEST_METHOD'] == 'POST') && (empty($posted_coins) || !is_array($posted_coins))) {
+            $this->error['warning'] = $this->language->get('error_coin_list');
+        } elseif (($this->request->server['REQUEST_METHOD'] == 'POST')) {
             $a = [];
             if (isset($_POST['payment_blockbee_cryptocurrencies'])) {
                 foreach ($_POST['payment_blockbee_cryptocurrencies'] as $value) {
@@ -94,7 +98,11 @@ class ControllerExtensionPaymentBlockBee extends Controller
          * Defining Cryptocurrencies
          */
 
-        $supported_coins = BlockBeeHelper::get_supported_coins();
+        $supported_coins = BlockBeeHelper::get_supported_coins() ?: [];
+
+        if (empty($supported_coins) && empty($data['error_warning'])) {
+            $data['error_warning'] = $this->language->get('error_coin_list');
+        }
 
         $data['payment_blockbee_cryptocurrencies_array'] = $supported_coins;
 
