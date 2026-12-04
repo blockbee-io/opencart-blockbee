@@ -177,6 +177,9 @@ The easiest and fastest way is via our live chat on our [website](https://blockb
 #### 1.3.0
 * Bugfixes
 
+#### 1.3.1
+* Bugfixes
+
 ### Upgrade Notice
 * No breaking changes.
 * After upgrading, open the BlockBee settings page once. This repairs the extension's events.

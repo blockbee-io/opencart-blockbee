@@ -77,6 +77,7 @@ $_['entry_sort_order'] = 'Sortierreihenfolge';
 
 // Error
 $_['error_permission'] = 'Warnung: Sie haben keine Berechtigung, das BlockBee-Zahlungsmodul zu ändern';
+$_['error_coin_list'] = 'Die Liste der Kryptowährungen konnte nicht von BlockBee geladen werden, daher können die Einstellungen gerade nicht gespeichert werden. Laden Sie diese Seite in ein paar Minuten neu.';
 $_['warning_currency_unsupported'] = 'Die Währung Ihres Shops (%s) ist nicht in der von BlockBee unterstützten Fiat-Liste enthalten. Schätzungen der Blockchain-Gebühren werden auf USD zurückfallen. Aktuelle Liste unter https://blockbee.io/fees/.';
 
 // Help hints

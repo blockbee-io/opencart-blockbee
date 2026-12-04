@@ -77,6 +77,7 @@ $_['entry_sort_order'] = 'Sort order';
 
 // Error
 $_['error_permission'] = 'Warning: You do not have permission to modify the BlockBee payment module';
+$_['error_coin_list'] = 'Could not load the cryptocurrency list from BlockBee, so the settings can\'t be saved right now. Reload this page in a few minutes.';
 $_['warning_currency_unsupported'] = 'Your store currency (%s) is not in BlockBee\'s supported fiat list. Blockchain fee estimates will fall back to USD. See https://blockbee.io/fees/ for the current supported set.';
 
 // Help hints

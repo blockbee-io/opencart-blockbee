@@ -77,6 +77,7 @@ $_['entry_sort_order'] = '排序顺序';
 
 // Error
 $_['error_permission'] = '警告：您没有权限修改 BlockBee 支付模块';
+$_['error_coin_list'] = '无法从 BlockBee 加载加密货币列表，因此暂时无法保存设置。请几分钟后重新加载此页面。';
 $_['warning_currency_unsupported'] = '您的商店货币（%s）不在 BlockBee 支持的法定货币列表中。区块链费用估算将回退至 USD。当前支持列表见 https://blockbee.io/fees/。';
 
 // Help hints

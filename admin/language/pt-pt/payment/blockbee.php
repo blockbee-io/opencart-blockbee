@@ -77,6 +77,7 @@ $_['entry_sort_order'] = 'Ordem de classificação';
 
 // Error
 $_['error_permission'] = 'Aviso: Não tem permissão para modificar o módulo de pagamento BlockBee';
+$_['error_coin_list'] = 'Não foi possível carregar a lista de criptomoedas da BlockBee, pelo que as definições não podem ser guardadas agora. Recarregue esta página dentro de alguns minutos.';
 $_['warning_currency_unsupported'] = 'A moeda da sua loja (%s) não está na lista de moedas suportadas pelo BlockBee. As estimativas de taxa de blockchain irão recorrer ao USD. Consulte https://blockbee.io/fees/ para a lista atual.';
 
 // Help hints
