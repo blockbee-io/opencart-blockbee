@@ -27,10 +27,7 @@ $_['text_status_offline'] = 'Der Zahlungsstatus kann gerade nicht abgerufen werd
 
 $_['branding_logo'] = '<img src="' . HTTP_SERVER . 'image/catalog/blockbee/payment_success.png" alt="blockbee" style="width:122px;" />';
 $_['wallet_text'] = 'WALLET';
-$_['qr_code_text_open'] = 'QR-Code öffnen';
-$_['qr_code_text_close'] = 'QR-Code schließen';
 
-$_['qrcode_show_text'] = 'QR-Code anzeigen';
 $_['qrcode_button_noamount_text'] = 'ADRESSE';
 $_['qrcode_button_amount_text'] = 'MIT BETRAG';
 $_['qrcode_alt_value_text'] = 'QR-Code mit Wert';
@@ -41,7 +38,9 @@ $_['qrcode_alt_show_value_text'] = 'QR-Code mit Wert anzeigen';
 $_['payment_notification'] = 'Bisher haben Sie %1s gesendet. Bitte senden Sie eine neue Zahlung, um die Bestellung wie oben angefordert abzuschließen';
 $_['notification_remaining'] = 'Aus technischen Gründen beträgt der Mindestbetrag pro Transaktion %1s, daher haben wir den Wert angepasst, indem wir den Restbetrag hinzugefügt haben.';
 
-$_['please_send_text'] = 'BITTE SENDEN';
+$_['text_payment_prompt'] = 'Bitte schließen Sie Ihre Zahlung mit den unten stehenden Angaben ab.';
+$_['text_min_amount'] = 'Mindestbetrag pro Transaktion: %s';
+$_['text_exchange_fee'] = 'Hinweis: Wenn Sie eine Börse nutzen, fügen Sie bitte die Börsengebühr zum überwiesenen Betrag hinzu. Börsen ziehen die Gebühr in der Regel vom überwiesenen Betrag ab.';
 $_['payment_confirmed_text'] = 'Ihre Zahlung wurde bestätigt!';
 $_['payment_order_cancelled'] = 'Bestellung wegen fehlender Zahlung storniert.';
 $_['waiting_payment_text'] = 'Warten auf Zahlung';
@@ -51,7 +50,7 @@ $_['payment_being_processed'] = 'Ihre Zahlung wird verarbeitet';
 $_['processing_blockchain'] = 'Die Verarbeitung kann je nach Blockchain einige Zeit dauern.';
 $_['order_cancelled_minute'] = 'Die Bestellung wird in weniger als einer Minute storniert.';
 $_['order_value_refresh'] = 'Der %1s-Umrechnungskurs wird angepasst in';
-$_['order_valid_time'] = 'Diese Bestellung ist gültig für <strong><span class="bb_cancel_timer" data-timestamp="%1s">%2s</span></strong>';
+$_['order_valid_time'] = 'Diese Bestellung ist gültig für <strong><span class="blockbee_cancel_timer" data-timestamp="%1s">%2s</span></strong>';
 
 $_['table_time'] = 'ZEIT';
 $_['table_value_paid'] = 'GEZAHLTER WERT';

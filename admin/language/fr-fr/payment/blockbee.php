@@ -41,7 +41,6 @@ $_['entry_status'] = 'Statut';
 
 $_['branding'] = 'Afficher le logo BlockBee et les crédits sous le code QR';
 
-$_['qrcode_default'] = 'Afficher le code QR';
 $_['qrcode'] = 'Code QR à afficher';
 $_['qrcode_size'] = 'Taille du code QR';
 $_['qrcode_without_ammount'] = 'Par défaut sans montant';

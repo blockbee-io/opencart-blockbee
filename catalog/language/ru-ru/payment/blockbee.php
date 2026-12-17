@@ -27,10 +27,7 @@ $_['text_status_offline'] = 'Сейчас не удаётся проверить
 
 $_['branding_logo'] = '<img src="' . HTTP_SERVER . 'image/catalog/blockbee/payment_success.png" alt="blockbee" style="width:122px;" />';
 $_['wallet_text'] = 'КОШЕЛЁК';
-$_['qr_code_text_open'] = 'Открыть QR-код';
-$_['qr_code_text_close'] = 'Закрыть QR-код';
 
-$_['qrcode_show_text'] = 'Показать QR-код';
 $_['qrcode_button_noamount_text'] = 'АДРЕС';
 $_['qrcode_button_amount_text'] = 'С СУММОЙ';
 $_['qrcode_alt_value_text'] = 'QR-код с суммой';
@@ -41,7 +38,9 @@ $_['qrcode_alt_show_value_text'] = 'Показать QR-код с суммой';
 $_['payment_notification'] = 'На данный момент вы отправили %1s. Пожалуйста, отправьте новый платёж для завершения заказа, как указано выше';
 $_['notification_remaining'] = 'По техническим причинам минимальная сумма за транзакцию — %1s, поэтому мы скорректировали значение, добавив к нему остаток.';
 
-$_['please_send_text'] = 'ПОЖАЛУЙСТА, ОТПРАВЬТЕ';
+$_['text_payment_prompt'] = 'Пожалуйста, завершите оплату, используя указанные ниже данные.';
+$_['text_min_amount'] = 'Минимальная сумма за транзакцию: %s';
+$_['text_exchange_fee'] = 'Примечание: Если вы используете биржу, добавьте комиссию биржи к отправляемой сумме. Биржи обычно вычитают комиссию из отправленной суммы.';
 $_['payment_confirmed_text'] = 'Ваш платёж подтверждён!';
 $_['payment_order_cancelled'] = 'Заказ отменён из-за отсутствия оплаты.';
 $_['waiting_payment_text'] = 'Ожидание оплаты';
@@ -51,7 +50,7 @@ $_['payment_being_processed'] = 'Ваш платёж обрабатываетс�
 $_['processing_blockchain'] = 'Обработка может занять некоторое время в зависимости от блокчейна.';
 $_['order_cancelled_minute'] = 'Заказ будет отменён менее чем через минуту.';
 $_['order_value_refresh'] = 'Курс конвертации %1s будет обновлён через';
-$_['order_valid_time'] = 'Этот заказ действителен <strong><span class="bb_cancel_timer" data-timestamp="%1s">%2s</span></strong>';
+$_['order_valid_time'] = 'Этот заказ действителен <strong><span class="blockbee_cancel_timer" data-timestamp="%1s">%2s</span></strong>';
 
 $_['table_time'] = 'ВРЕМЯ';
 $_['table_value_paid'] = 'ОПЛАЧЕННАЯ СУММА';

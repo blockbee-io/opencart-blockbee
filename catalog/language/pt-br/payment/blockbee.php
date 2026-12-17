@@ -27,10 +27,7 @@ $_['text_status_offline'] = 'Não conseguimos verificar o status do seu pagament
 
 $_['branding_logo'] = '<img src="' . HTTP_SERVER . 'image/catalog/blockbee/payment_success.png" alt="blockbee" style="width:122px;" />';
 $_['wallet_text'] = 'CARTEIRA';
-$_['qr_code_text_open'] = 'Abrir código QR';
-$_['qr_code_text_close'] = 'Fechar código QR';
 
-$_['qrcode_show_text'] = 'Mostrar o código QR';
 $_['qrcode_button_noamount_text'] = 'ENDEREÇO';
 $_['qrcode_button_amount_text'] = 'COM VALOR';
 $_['qrcode_alt_value_text'] = 'Código QR com valor';
@@ -41,7 +38,9 @@ $_['qrcode_alt_show_value_text'] = 'Mostrar código QR com valor';
 $_['payment_notification'] = 'Até agora você enviou %1s. Por favor envie um novo pagamento para concluir o pedido, conforme solicitado acima';
 $_['notification_remaining'] = 'Por razões técnicas, o valor mínimo por transação é %1s, então ajustamos o valor adicionando o restante a ele.';
 
-$_['please_send_text'] = 'POR FAVOR ENVIE';
+$_['text_payment_prompt'] = 'Conclua o pagamento usando os dados abaixo.';
+$_['text_min_amount'] = 'Valor mínimo por transação: %s';
+$_['text_exchange_fee'] = 'Nota: Se estiver a usar uma exchange, por favor adicione a taxa da exchange ao valor enviado. As exchanges geralmente deduzem a taxa do valor enviado.';
 $_['payment_confirmed_text'] = 'Seu pagamento foi confirmado!';
 $_['payment_order_cancelled'] = 'Pedido cancelado por falta de pagamento.';
 $_['waiting_payment_text'] = 'Aguardando pagamento';
@@ -51,7 +50,7 @@ $_['payment_being_processed'] = 'Seu pagamento está sendo processado';
 $_['processing_blockchain'] = 'O processamento pode demorar dependendo da blockchain.';
 $_['order_cancelled_minute'] = 'O pedido será cancelado em menos de um minuto.';
 $_['order_value_refresh'] = 'A taxa de conversão de %1s será atualizada em';
-$_['order_valid_time'] = 'Este pedido será válido por <strong><span class="bb_cancel_timer" data-timestamp="%1s">%2s</span></strong>';
+$_['order_valid_time'] = 'Este pedido será válido por <strong><span class="blockbee_cancel_timer" data-timestamp="%1s">%2s</span></strong>';
 
 $_['table_time'] = 'HORA';
 $_['table_value_paid'] = 'VALOR PAGO';
