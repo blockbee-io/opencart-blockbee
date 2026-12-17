@@ -194,12 +194,6 @@ class ControllerExtensionPaymentBlockBee extends Controller
             $data['payment_blockbee_qrcode'] = $this->config->get('payment_blockbee_qrcode');
         }
 
-        if (isset($this->request->post['payment_blockbee_qrcode_default'])) {
-            $data['payment_blockbee_qrcode_default'] = $this->request->post['payment_blockbee_qrcode_default'];
-        } else {
-            $data['payment_blockbee_qrcode_default'] = $this->config->get('payment_blockbee_qrcode_default');
-        }
-
         if (isset($this->request->post['payment_blockbee_qrcode_size'])) {
             $data['payment_blockbee_qrcode_size'] = $this->request->post['payment_blockbee_qrcode_size'];
         } else {
